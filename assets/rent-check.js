@@ -15,7 +15,7 @@ const out=await r.json();
 if(r.ok&&out.success){fields.hidden=true;thanks.hidden=false;thanks.focus();return;}
 throw new Error('send failed');
 }catch(x){
-const a=err.querySelector('a');const txt=(pt?'Olá The Blue Door, gostaria de uma avaliação de renda gratuita.\nNome: ':'Hello The Blue Door, I would like a free rent check.\nName: ')+v('name')+(pt?'\nLocalização: ':'\nLocation: ')+v('location')+(pt?'\nSituação: ':'\nSituation: ')+v('situation');
+const a=err.querySelector('a');const txt=(pt?'Olá The Blue Door, gostaria de uma estimativa de renda gratuita.\nNome: ':'Hello The Blue Door, I would like a free rent check.\nName: ')+v('name')+(pt?'\nLocalização: ':'\nLocation: ')+v('location')+(pt?'\nSituação: ':'\nSituation: ')+v('situation');
 a.href='https://wa.me/351910174828?text='+encodeURIComponent(txt);err.hidden=false;btn.disabled=false;btn.textContent=label;}
 });
 })();
