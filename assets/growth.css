@@ -1,0 +1,18 @@
+.start-points{padding-bottom:40px}
+.market-2026 .stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.stat-card{background:#fff;border:1px solid var(--line);border-top:2px solid #bd923e;padding:30px;display:flex;flex-direction:column}
+.stat-card strong{font:400 52px/1 Fraunces,Georgia,serif;color:var(--navy);letter-spacing:-.03em}
+.stat-card p{font-size:14px;color:var(--muted);margin-top:16px;line-height:1.65}
+.stat-card a{margin-top:auto;padding-top:18px;font-size:12px;color:#866323;text-decoration:underline;text-underline-offset:4px}
+.market-note{font-size:13px;color:var(--muted);margin-top:24px;max-width:760px}
+.rent-check{background:#e9e3d6;border-top:1px solid #d5c6a6;padding:88px 0}
+.rent-check-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:start}
+.rent-check-copy>p{margin-top:18px;color:var(--muted)}
+.rent-check-copy .list{margin-top:14px}
+.rent-check-copy .rc-small{font-size:13px;margin:18px 0 22px}
+.rent-check .enquiry-form{box-shadow:0 18px 42px rgba(10,24,52,.08)}
+.rc-btn{margin-top:24px;width:100%}
+.rc-thanks:focus{outline:none}
+@media(max-width:900px){.market-2026 .stat-grid{grid-template-columns:1fr}.rent-check-grid{grid-template-columns:1fr;gap:36px}}
+@media(max-width:650px){.rent-check{padding:56px 0}.stat-card{padding:24px}.stat-card strong{font-size:44px}.start-points{padding-bottom:16px}}
+.rent-check-copy>.eyebrow::before{content:'';display:inline-block;width:25px;height:1px;background:currentColor;vertical-align:middle;margin-right:12px}
