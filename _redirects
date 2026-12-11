@@ -8,3 +8,9 @@
 /short-stay /property-management 301
 /guides /property-management 301
 /guides/* /property-management 301
+/long-term-management.html /property-management 301
+/long-term-management /property-management 301
+/home-care.html /property-management 301
+/home-care /property-management 301
+/cleaning-maintenance.html /property-management 301
+/cleaning-maintenance /property-management 301
