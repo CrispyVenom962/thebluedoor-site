@@ -1,9 +1,9 @@
 'use strict';
-const PTL=document.documentElement.lang.startsWith('pt');const L=(en,pt)=>PTL?pt:en;
+const LG=document.documentElement.lang.slice(0,2);const PTL=LG==='pt';const L=(en,pt)=>PTL?pt:en;const MENU={en:['Menu','Close'],pt:['Menu','Fechar'],fr:['Menu','Fermer'],de:['Menü','Schließen'],zh:['菜单','关闭'],he:['תפריט','סגירה']}[LG]||['Menu','Close'];
 const toggle = document.querySelector('.nav-toggle');
 const menu = document.querySelector('#site-menu');
-function closeMenu(){if(!toggle||!menu)return;menu.classList.remove('is-open');toggle.setAttribute('aria-expanded','false');toggle.textContent=L('Menu','Menu');}
-if(toggle&&menu){toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?L('Close','Fechar'):L('Menu','Menu');menu.classList.toggle('is-open',open);});menu.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){closeMenu();toggle.focus();}});document.addEventListener('click',e=>{if(!e.target.closest('.site-header'))closeMenu();});window.matchMedia('(min-width:901px)').addEventListener('change',e=>{if(e.matches)closeMenu();});}
+function closeMenu(){if(!toggle||!menu)return;menu.classList.remove('is-open');toggle.setAttribute('aria-expanded','false');toggle.textContent=MENU[0];}
+if(toggle&&menu){toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?MENU[1]:MENU[0];menu.classList.toggle('is-open',open);});menu.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){closeMenu();toggle.focus();}});document.addEventListener('click',e=>{if(!e.target.closest('.site-header'))closeMenu();});window.matchMedia('(min-width:901px)').addEventListener('change',e=>{if(e.matches)closeMenu();});}
 const form=document.querySelector('#enquiry-form');
 if(form){
 const btn=form.querySelector('#send-btn'),err=form.querySelector('#form-error'),fields=form.querySelector('#enquiry-fields'),thanks=form.querySelector('#form-thanks'),waErr=form.querySelector('#error-wa');

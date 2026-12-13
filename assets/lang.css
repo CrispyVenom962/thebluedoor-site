@@ -27,3 +27,17 @@
 .lang-menu summary{padding-right:12px}
 .lang-menu summary::after,.lang-menu[open] summary::after{content:none!important;display:none!important}
 .lang-menu summary{font-weight:500}
+.flag-fr{background-image:linear-gradient(90deg,#002654 33.3%,#fff 33.3% 66.6%,#ce1126 66.6%)}
+.flag-de{background-image:linear-gradient(180deg,#000 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%)}
+.flag-he{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 15'%3E%3Crect width='22' height='15' fill='%23fff'/%3E%3Crect y='1.5' width='22' height='2' fill='%230038b8'/%3E%3Crect y='11.5' width='22' height='2' fill='%230038b8'/%3E%3Cpath d='M11 4.6l2.6 4.5H8.4zM11 10.4L8.4 5.9h5.2z' fill='none' stroke='%230038b8' stroke-width='.7'/%3E%3C/svg%3E")}
+.flag-zh{background:#fff;color:#9a7633;font-size:11px;font-weight:700;line-height:15px;text-align:center;font-style:normal;box-shadow:0 0 0 1px #c9b48a}
+html[dir=rtl] .lang-list{right:auto;left:0}
+html[dir=rtl] .section-head .eyebrow::before,html[dir=rtl] .copy>.eyebrow::before{margin-right:0;margin-left:12px}
+html[dir=rtl] .hero-photographic{background-image:linear-gradient(270deg,rgba(7,22,47,.96) 0%,rgba(9,27,55,.92) 32%,rgba(10,29,57,.69) 53%,rgba(10,29,57,.12) 78%),url('blue-door-hero.webp');background-position:30% 51%}
+@media(max-width:900px){html[dir=rtl] .hero-photographic{background-image:linear-gradient(270deg,rgba(7,22,47,.95),rgba(9,27,55,.75) 58%,rgba(9,27,55,.24)),url('blue-door-hero.webp')}}
+@media(max-width:650px){html[dir=rtl] .hero-photographic{background-image:linear-gradient(180deg,rgba(7,22,47,.94) 0%,rgba(7,22,47,.84) 48%,rgba(7,22,47,.35) 100%),url('blue-door-hero.webp')}}
+html[lang=zh-Hans] body{font-family:Inter,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",Arial,sans-serif}
+html[lang=zh-Hans] h1,html[lang=zh-Hans] h2,html[lang=zh-Hans] h3{letter-spacing:0;font-family:"PingFang SC","Noto Serif SC","Songti SC",Fraunces,serif}
+html[lang=he] h1,html[lang=he] h2,html[lang=he] h3{letter-spacing:0;font-family:"Frank Ruhl Libre",David,Fraunces,Georgia,serif}
+html[lang=he] em,html[lang=zh-Hans] em{font-style:normal}
+@media(max-width:650px){html[lang=zh-Hans] .hero-photographic h1{font-size:32px!important}}
