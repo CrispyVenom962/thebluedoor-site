@@ -119,3 +119,6 @@ html[dir=rtl] .choice-go{right:auto;left:18px;transform:scaleX(-1)}
 @media(max-width:650px){.choose{grid-template-columns:1fr;gap:10px}.choice{flex-direction:row;align-items:center;padding:14px 16px;gap:14px}.choice-tx strong{font-size:17px}.choice-tx small{font-size:12.5px}.choice-go{position:static;margin-left:auto}html[dir=rtl] .choice-go{margin-left:0;margin-right:auto}.choose-label{font-size:19px;margin-top:26px}}
 html[lang=zh-Hans] .choice-tx strong,html[lang=zh-Hans] .choose-label{font-family:"PingFang SC","Noto Serif SC",serif}
 html[lang=he] .choice-tx strong,html[lang=he] .choose-label{font-family:"Frank Ruhl Libre",David,Fraunces,Georgia,serif}
+.oneoff-line{margin-top:16px;font-size:14px;color:#cfd9e5}
+.oneoff-line a{color:#efcf8a;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+#one-off{scroll-margin-top:100px}
