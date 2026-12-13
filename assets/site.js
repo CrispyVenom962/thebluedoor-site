@@ -6,6 +6,7 @@ function closeMenu(){if(!toggle||!menu)return;menu.classList.remove('is-open');t
 if(toggle&&menu){toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?MENU[1]:MENU[0];menu.classList.toggle('is-open',open);});menu.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){closeMenu();toggle.focus();}});document.addEventListener('click',e=>{if(!e.target.closest('.site-header'))closeMenu();});window.matchMedia('(min-width:901px)').addEventListener('change',e=>{if(e.matches)closeMenu();});}
 const form=document.querySelector('#enquiry-form');
 if(form){
+const nd=new URLSearchParams(location.search).get('need');if(nd&&form.elements.need){const o=[...form.elements.need.options].find(x=>x.value===nd);if(o)form.elements.need.value=nd;}
 const btn=form.querySelector('#send-btn'),err=form.querySelector('#form-error'),fields=form.querySelector('#enquiry-fields'),thanks=form.querySelector('#form-thanks'),waErr=form.querySelector('#error-wa');
 const val=n=>String(form.elements[n]?form.elements[n].value:'').trim();
 function fallbackText(){return L('Hello The Blue Door, I\u2019d like to talk about managing my property.\nName: ','Olá The Blue Door, gostaria de falar sobre a gestão do meu imóvel.\nNome: ')+val('name')+L('\nPhone: ','\nTelefone: ')+val('phone')+L('\nLocation: ','\nLocalização: ')+val('location')+L('\nSituation: ','\nSituação: ')+val('situation');}
@@ -14,7 +15,7 @@ e.preventDefault();err.hidden=true;
 if(form.elements.botcheck&&form.elements.botcheck.checked)return;
 if(!form.reportValidity())return;
 btn.disabled=true;const label=btn.textContent;btn.textContent=L('Sending...','A enviar...');
-const data={access_key:val('access_key'),subject:val('subject'),from_name:val('from_name'),name:val('name'),phone:val('phone'),location:val('location'),situation:val('situation'),message:val('message')||L('(no message)','(sem mensagem)')};
+const data={access_key:val('access_key'),subject:val('subject'),from_name:val('from_name'),name:val('name'),phone:val('phone'),location:val('location'),need:(form.elements.need&&form.elements.need.selectedOptions[0]?form.elements.need.selectedOptions[0].text:''),situation:val('situation'),message:val('message')||L('(no message)','(sem mensagem)')};
 if(val('email'))data.email=val('email');
 try{
 const res=await fetch(form.action,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});
