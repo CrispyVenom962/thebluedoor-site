@@ -92,3 +92,4 @@ body{padding-bottom:72px}
 .hero .actions{display:flex!important;flex-direction:row!important}
 @media(max-width:900px){.hero .actions .btn{width:100%}.hero .actions{flex-direction:column!important;align-items:flex-start!important}}
 .btn .button-arrow{width:16px;height:16px;flex:none;stroke:currentColor;stroke-width:2}
+@media(max-width:900px){.mbar{transform:translateY(110%);transition:transform .25s ease}.mbar.show{transform:none}}

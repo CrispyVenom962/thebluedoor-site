@@ -37,3 +37,6 @@ document.documentElement.classList.add('has-motion');
 /* Language dropdown: close on outside tap or Escape */
 document.addEventListener('click',e=>{document.querySelectorAll('.lang-menu[open]').forEach(d=>{if(!d.contains(e.target))d.removeAttribute('open');});});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.lang-menu[open]').forEach(d=>{d.removeAttribute('open');d.querySelector('summary').focus();});});
+
+/* Mobile action bar: show only after scrolling past the first screen */
+(()=>{const bar=document.querySelector('.mbar');if(!bar)return;const hero=document.querySelector('.hero,.page-hero');const set=()=>{const lim=hero?hero.offsetHeight-80:300;bar.classList.toggle('show',window.scrollY>lim);};set();window.addEventListener('scroll',set,{passive:true});})();
