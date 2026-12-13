@@ -104,3 +104,18 @@ body{padding-bottom:72px}
 .choice .button-arrow{width:16px;height:16px;stroke:currentColor;stroke-width:2;flex:none}
 @media(max-width:650px){.choose{flex-direction:column}.choice{width:100%}}
 html[dir=rtl] .choice .button-arrow{transform:scaleX(-1)}
+/* Hero choice cards (v2) */
+.choose-label{font-family:Fraunces,Georgia,serif;font-size:21px;font-weight:400;letter-spacing:0;text-transform:none;color:#fff;margin-top:34px}
+.choose{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px;max-width:760px}
+.choice{display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-height:0;padding:20px 20px 18px;border-radius:10px;background:rgba(10,24,52,.55);border:1px solid rgba(230,201,142,.45);color:#fff!important;font-weight:400;position:relative;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .2s,border-color .2s,transform .2s}
+.choice:hover{background:rgba(10,24,52,.78);border-color:#e6c98e;transform:translateY(-2px);text-decoration:none}
+.choice-ic{width:42px;height:42px;border-radius:50%;background:#dfbc72;color:#0a1834;display:flex;align-items:center;justify-content:center;flex:none}
+.choice-ic svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.choice-tx{display:flex;flex-direction:column;gap:4px}
+.choice-tx strong{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:19px;line-height:1.2;color:#fff}
+.choice-tx small{font-size:13px;line-height:1.45;color:#cfd9e5}
+.choice-go{position:absolute;top:16px;right:18px;font-size:26px;line-height:1;color:#e6c98e}
+html[dir=rtl] .choice-go{right:auto;left:18px;transform:scaleX(-1)}
+@media(max-width:650px){.choose{grid-template-columns:1fr;gap:10px}.choice{flex-direction:row;align-items:center;padding:14px 16px;gap:14px}.choice-tx strong{font-size:17px}.choice-tx small{font-size:12.5px}.choice-go{position:static;margin-left:auto}html[dir=rtl] .choice-go{margin-left:0;margin-right:auto}.choose-label{font-size:19px;margin-top:26px}}
+html[lang=zh-Hans] .choice-tx strong,html[lang=zh-Hans] .choose-label{font-family:"PingFang SC","Noto Serif SC",serif}
+html[lang=he] .choice-tx strong,html[lang=he] .choose-label{font-family:"Frank Ruhl Libre",David,Fraunces,Georgia,serif}
