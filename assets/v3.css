@@ -106,7 +106,7 @@ body{padding-bottom:72px}
 html[dir=rtl] .choice .button-arrow{transform:scaleX(-1)}
 /* Hero choice cards (v2) */
 .choose-label{font-family:Fraunces,Georgia,serif;font-size:21px;font-weight:400;letter-spacing:0;text-transform:none;color:#fff;margin-top:34px}
-.choose{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px;max-width:760px}
+.choose{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px;max-width:760px}
 .choice{display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-height:0;padding:20px 20px 18px;border-radius:10px;background:rgba(10,24,52,.55);border:1px solid rgba(230,201,142,.45);color:#fff!important;font-weight:400;position:relative;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .2s,border-color .2s,transform .2s}
 .choice:hover{background:rgba(10,24,52,.78);border-color:#e6c98e;transform:translateY(-2px);text-decoration:none}
 .choice-ic{width:42px;height:42px;border-radius:50%;background:#dfbc72;color:#0a1834;display:flex;align-items:center;justify-content:center;flex:none}
