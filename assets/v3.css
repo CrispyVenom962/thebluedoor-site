@@ -122,3 +122,5 @@ html[lang=he] .choice-tx strong,html[lang=he] .choose-label{font-family:"Frank R
 .oneoff-line{margin-top:16px;font-size:14px;color:#cfd9e5}
 .oneoff-line a{color:#efcf8a;font-weight:600;text-decoration:underline;text-underline-offset:4px}
 #one-off{scroll-margin-top:100px}
+.ghelp{margin-top:18px;font-weight:600;color:var(--ink)}
+.copy .lic a{color:inherit;text-decoration:underline}
