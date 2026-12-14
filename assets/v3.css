@@ -124,3 +124,4 @@ html[lang=he] .choice-tx strong,html[lang=he] .choose-label{font-family:"Frank R
 #one-off{scroll-margin-top:100px}
 .ghelp{margin-top:18px;font-weight:600;color:var(--ink)}
 .copy .lic a{color:inherit;text-decoration:underline}
+.avatar-img{width:88px;height:88px;border-radius:50%;object-fit:cover;display:block;margin-bottom:16px;border:2px solid #e6c98e}
