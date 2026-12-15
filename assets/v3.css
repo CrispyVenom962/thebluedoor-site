@@ -125,3 +125,17 @@ html[lang=he] .choice-tx strong,html[lang=he] .choose-label{font-family:"Frank R
 .ghelp{margin-top:18px;font-weight:600;color:var(--ink)}
 .copy .lic a{color:inherit;text-decoration:underline}
 .avatar-img{width:88px;height:88px;border-radius:50%;object-fit:cover;display:block;margin-bottom:16px;border:2px solid #e6c98e}
+/* New Year offer (auto-hidden from 1 Feb 2027 via html.promo-over) */
+.std-only{display:none}
+html.promo-over .promo-only{display:none!important}
+html.promo-over .std-only{display:revert}
+.promo-bar{background:linear-gradient(90deg,#c9a45c,#e6c98e 50%,#c9a45c);color:#11244b;font-size:14px;line-height:1.4}
+.promo-bar .wrap{display:flex;align-items:center;justify-content:center;gap:10px;padding-top:9px;padding-bottom:9px;text-align:center;flex-wrap:wrap}
+.promo-bar a{color:#11244b;font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.promo-bar .spark{width:13px;height:13px;fill:#11244b;flex:none}
+.price-main.festive{position:relative;overflow:hidden;background-image:radial-gradient(circle at 88% 12%,rgba(230,201,142,.22),transparent 38%),radial-gradient(circle at 8% 92%,rgba(230,201,142,.12),transparent 40%)}
+.promo-ribbon{display:inline-flex;align-items:center;gap:7px;background:#e6c98e;color:#11244b;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.promo-ribbon .spark{width:11px;height:11px;fill:#11244b}
+.price-main.festive:after{content:'';position:absolute;right:18px;top:18px;width:46px;height:46px;opacity:.55;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23e6c98e' d='M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z'/%3E%3C/svg%3E") no-repeat center/contain}
+@media(max-width:650px){.promo-bar{font-size:13px}.promo-bar .spark{display:none}}
+html.promo-over .price-main.festive{background-image:none}html.promo-over .price-main.festive:after{display:none}
