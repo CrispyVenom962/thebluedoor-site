@@ -174,3 +174,5 @@ html.promo-over .plan.festive-plan:before{display:none}
 @media(max-width:650px){.plan.festive-plan{padding-top:60px!important}.price-main.festive{padding-top:62px!important}}
 html.promo-over .garland{display:none}html.promo-over .plan.festive-plan,html.promo-over .price-main.festive{padding-top:revert!important}
 .price-main.festive:after{top:64px}
+.gnotice{max-width:860px;background:#f7f3ea;border-left:3px solid #dfbc72;border-radius:0 6px 6px 0;padding:16px 20px;font-size:15px;line-height:1.6;color:#1b2a44}
+.gnotice b{color:#11244b}
