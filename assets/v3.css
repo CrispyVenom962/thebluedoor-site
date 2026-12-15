@@ -139,3 +139,19 @@ html.promo-over .std-only{display:revert}
 .price-main.festive:after{content:'';position:absolute;right:18px;top:18px;width:46px;height:46px;opacity:.55;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23e6c98e' d='M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z'/%3E%3C/svg%3E") no-repeat center/contain}
 @media(max-width:650px){.promo-bar{font-size:13px}.promo-bar .spark{display:none}}
 html.promo-over .price-main.festive{background-image:none}html.promo-over .price-main.festive:after{display:none}
+/* New Year offer - fun layer */
+.promo-bar{background:linear-gradient(100deg,#c9a45c 0%,#e6c98e 25%,#f6e7c4 40%,#e6c98e 55%,#c9a45c 100%);background-size:250% 100%;animation:bdShimmer 6s linear infinite}
+@keyframes bdShimmer{0%{background-position:100% 0}100%{background-position:-150% 0}}
+.promo-bar .spark{animation:bdTwinkle 2.4s ease-in-out infinite}
+.promo-bar .spark:last-of-type{animation-delay:1.2s}
+@keyframes bdTwinkle{0%,100%{transform:scale(.8) rotate(0);opacity:.6}50%{transform:scale(1.25) rotate(45deg);opacity:1}}
+.cd{display:inline-flex;align-items:center;gap:5px;background:#11244b;color:#f6e7c4;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;white-space:nowrap}
+.cd b{font-size:14px;color:#e6c98e}
+.promo-cta{display:flex;align-items:center;flex-wrap:wrap;gap:12px 16px;margin:22px 0 26px}
+.promo-cta .btn{min-height:50px;padding:12px 20px;animation:bdPulse 2.8s ease-in-out infinite}
+@keyframes bdPulse{0%,100%{box-shadow:0 0 0 0 rgba(230,201,142,.55)}60%{box-shadow:0 0 0 12px rgba(230,201,142,0)}}
+.cd-card{background:rgba(230,201,142,.15);border:1px solid rgba(230,201,142,.45);padding:6px 12px;font-size:13px}
+.cd-card b{font-size:16px}
+.price-main.festive:after{animation:bdTwinkle 3.2s ease-in-out infinite}
+@media(max-width:650px){.promo-cta .btn{width:100%}.promo-bar .cd{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.promo-bar,.promo-bar .spark,.promo-cta .btn,.price-main.festive:after{animation:none}}
