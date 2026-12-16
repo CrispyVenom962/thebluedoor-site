@@ -126,9 +126,9 @@ html[lang=he] .choice-tx strong,html[lang=he] .choose-label{font-family:"Frank R
 .copy .lic a{color:inherit;text-decoration:underline}
 .avatar-img{width:88px;height:88px;border-radius:50%;object-fit:cover;display:block;margin-bottom:16px;border:2px solid #e6c98e}
 /* New Year offer (auto-hidden from 1 Feb 2027 via html.promo-over) */
-.std-only{display:none}
+.std-only{display:none!important}
 html.promo-over .promo-only{display:none!important}
-html.promo-over .std-only{display:revert}
+html.promo-over .std-only{display:revert!important}
 .promo-bar{background:linear-gradient(90deg,#c9a45c,#e6c98e 50%,#c9a45c);color:#11244b;font-size:14px;line-height:1.4}
 .promo-bar .wrap{display:flex;align-items:center;justify-content:center;gap:10px;padding-top:9px;padding-bottom:9px;text-align:center;flex-wrap:wrap}
 .promo-bar a{color:#11244b;font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
