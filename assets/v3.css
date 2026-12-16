@@ -176,3 +176,8 @@ html.promo-over .garland{display:none}html.promo-over .plan.festive-plan,html.pr
 .price-main.festive:after{top:64px}
 .gnotice{max-width:860px;background:#f7f3ea;border-left:3px solid #dfbc72;border-radius:0 6px 6px 0;padding:16px 20px;font-size:15px;line-height:1.6;color:#1b2a44}
 .gnotice b{color:#11244b}
+.pricelist{list-style:none;margin:0;padding:0;border-top:1px solid rgba(17,36,75,.12)}
+.pricelist li{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:12px 0;border-bottom:1px solid rgba(17,36,75,.12)}
+.pricelist li span{flex:1}
+.pricelist li b{white-space:nowrap;text-align:right;min-width:7.5em;color:var(--navy,#11244b)}
+[dir=rtl] .pricelist li b{text-align:left}
