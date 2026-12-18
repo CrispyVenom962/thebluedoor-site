@@ -8,7 +8,7 @@ body{background:#fff;color:var(--ink)}
 .site-header{background:rgba(255,255,255,.9);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);color:var(--ink);border-bottom:1px solid #ececf0}
 .site-header .brand span{color:var(--deep)}
 .site-header .brand small{color:#7a8496}
-.site-header .brand img{box-shadow:0 0 0 1px #e6e8ec}
+.brand img{border-radius:50%!important;box-shadow:none!important;background:transparent!important;border:0!important}
 .nav-links a{color:#2b3445}
 .nav-links a:hover{color:var(--navy)}
 .nav-links a[aria-current=page]{color:var(--navy);font-weight:600}
