@@ -159,5 +159,5 @@ html[dir=rtl] .bdc{left:auto;right:16px}
 .bdc-s{grid-column:1/-1;background:#fff;color:var(--navy)}
 .bdc-b button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .bdc-open{background:none;border:0;padding:0;margin-inline-start:12px;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-@media(max-width:1080px){body:has(.mbar) .bdc{bottom:92px}}
+@media(max-width:699px){.bdc{left:0;right:0;bottom:0;max-width:none;border-radius:20px 20px 0 0;border-bottom:0;padding:16px 16px calc(14px + env(safe-area-inset-bottom))}.bdc-p{margin-bottom:12px}}
 @media(min-width:700px){.bdc{left:24px;bottom:24px}}
