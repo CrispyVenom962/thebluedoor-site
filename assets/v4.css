@@ -162,9 +162,7 @@ html[dir=rtl] .bdc{left:auto;right:16px}
 @media(max-width:699px){.bdc{left:0;right:0;bottom:0;max-width:none;border-radius:20px 20px 0 0;border-bottom:0;padding:16px 16px calc(14px + env(safe-area-inset-bottom))}.bdc-p{margin-bottom:12px}}
 @media(min-width:700px){.bdc{left:24px;bottom:24px}}
 
-/* Premium service icons */
-.choice-ic{width:52px;height:52px;background:radial-gradient(circle at 32% 26%,#fff 0,#f4f6fa 60%,#e9edf4 100%);box-shadow:inset 0 0 0 1px rgba(201,164,92,.6),inset 0 0 0 4px #fff,inset 0 0 0 5px rgba(17,36,75,.08),0 8px 18px -8px rgba(0,0,0,.45)}
-.choice-ic svg{width:34px;height:34px;stroke-width:1.45;stroke:var(--navy)}
-.choice-ic .g{stroke:var(--gold);stroke-width:1.6}
-.choice-ic .gf{fill:var(--gold);stroke:none}
-.choice:hover .choice-ic{box-shadow:inset 0 0 0 1.5px var(--gold),inset 0 0 0 4px #fff,inset 0 0 0 5px rgba(17,36,75,.08),0 10px 22px -8px rgba(0,0,0,.5)}
+/* Service icons (gold line art) */
+.choice-ic{width:64px;height:64px;background:none!important;box-shadow:none!important;border-radius:0}
+.choice-ic img{width:64px;height:64px;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
+@media(min-width:900px){.choice-ic,.choice-ic img{width:84px;height:84px}}
